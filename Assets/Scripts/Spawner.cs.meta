@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 6f2f0fd0380aa3a469e37be1bcb125a8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - obstaclePrefab: {fileID: 3154836421224139386, guid: 1e50b99cc0aeec547a26dbf931d7fce9, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
