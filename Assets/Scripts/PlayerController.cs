@@ -16,6 +16,7 @@ public class PlayerController : MonoBehaviour
 
         Vector3 targetPosition = new Vector3((currentLane - 1) * laneDistance, 0.5f, transform.position.z);
         transform.position = Vector3.Lerp(transform.position, targetPosition, speed * Time.deltaTime);
+        transform.rotation = Quaternion.identity;
     }
 
     void OnCollisionEnter(Collision collision)
@@ -26,3 +27,5 @@ public class PlayerController : MonoBehaviour
         }
     }
 }
+
+//Version Player 1.0

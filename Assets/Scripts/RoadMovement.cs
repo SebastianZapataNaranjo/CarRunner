@@ -3,15 +3,20 @@ using UnityEngine;
 public class RoadMovement : MonoBehaviour
 {
     public float speed = 10f;
-    public float resetZ = 20f;
+    public Transform player;
+    public float roadLength = 100f;
 
     void Update()
     {
         transform.Translate(Vector3.back * speed * Time.deltaTime);
 
-        if (transform.position.z < -10f)
+        if (transform.position.z < player.position.z - roadLength)
         {
-            transform.position = new Vector3(0, 0, resetZ);
+            transform.position = new Vector3(
+                transform.position.x,
+                transform.position.y,
+                transform.position.z + roadLength * 3f
+            );
         }
     }
 }
